@@ -1,5 +1,4 @@
-mermaid
-
+   mermaid
 flowchart TD
     A[Старт] --> B{Проверка входа?}
     B -->|Да| C[Успех]
